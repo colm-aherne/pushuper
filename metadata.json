@@ -1,0 +1,10 @@
+{
+  "name": "FormCheck AI",
+  "description": "A screen time allowance manager that requires AI-verified exercises to unlock screen time.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
